@@ -458,6 +458,10 @@
       {
         "netclass": "Power",
         "pattern": "+3V3"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/Supply"
       }
     ]
   },
