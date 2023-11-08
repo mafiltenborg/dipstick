@@ -1,0 +1,7 @@
+# Kicad creates its own backups - don't mess with those
+*-backups/**
+gerbers/**
+fp-info-cache
+*.csv
+*.xml
+
