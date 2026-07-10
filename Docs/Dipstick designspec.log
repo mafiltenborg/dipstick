@@ -1,0 +1,285 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.8)  10 APR 2026 15:50
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**"./Dipstick designspec.tex"
+(Dipstick designspec.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(C:\Program Files\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Program Files\MiKTeX\tex/latex/base\size11.clo
+File: size11.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count275
+\c@section=\count276
+\c@subsection=\count277
+\c@subsubsection=\count278
+\c@paragraph=\count279
+\c@subparagraph=\count280
+\c@figure=\count281
+\c@table=\count282
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen148
+)
+(C:\Users\mfi\AppData\Roaming\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty
+Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
+
+\f@nch@headwidth=\skip51
+\f@nch@offset@elh=\skip52
+\f@nch@offset@erh=\skip53
+\f@nch@offset@olh=\skip54
+\f@nch@offset@orh=\skip55
+\f@nch@offset@elf=\skip56
+\f@nch@offset@erf=\skip57
+\f@nch@offset@olf=\skip58
+\f@nch@offset@orf=\skip59
+\f@nch@height=\skip60
+\f@nch@footalignment=\skip61
+\f@nch@widthL=\skip62
+\f@nch@widthC=\skip63
+\f@nch@widthR=\skip64
+\@temptokenb=\toks17
+)
+(C:\Program Files\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:\Program Files\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks18
+)
+(C:\Program Files\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(C:\Program Files\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(C:\Program Files\MiKTeX\tex/latex/graphics-cfg\graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+
+(C:\Program Files\MiKTeX\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen149
+\Gin@req@width=\dimen150
+)
+(C:\Users\mfi\AppData\Roaming\MiKTeX\tex/latex/float\float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count283
+\float@exts=\toks19
+\float@box=\box53
+\@float@everytoks=\toks20
+\@floatcapt=\box54
+)
+(C:\Users\mfi\AppData\Roaming\MiKTeX\tex/latex/geometry\geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(C:\Program Files\MiKTeX\tex/generic/iftex\ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+
+(C:\Program Files\MiKTeX\tex/generic/iftex\iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count284
+\Gm@cntv=\count285
+\c@Gm@tempcnt=\count286
+\Gm@bindingoffset=\dimen151
+\Gm@wd@mp=\dimen152
+\Gm@odd@mp=\dimen153
+\Gm@even@mp=\dimen154
+\Gm@layoutwidth=\dimen155
+\Gm@layoutheight=\dimen156
+\Gm@layouthoffset=\dimen157
+\Gm@layoutvoffset=\dimen158
+\Gm@dimlist=\toks21
+
+(C:\Users\mfi\AppData\Roaming\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Program Files\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def
+File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count287
+)
+(Dipstick designspec.aux)
+\openout1 = `"Dipstick designspec.aux"'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 17.
+LaTeX Font Info:    ... okay on input line 17.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 17.
+LaTeX Font Info:    ... okay on input line 17.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 17.
+LaTeX Font Info:    ... okay on input line 17.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 17.
+LaTeX Font Info:    ... okay on input line 17.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 17.
+LaTeX Font Info:    ... okay on input line 17.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 17.
+LaTeX Font Info:    ... okay on input line 17.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 17.
+LaTeX Font Info:    ... okay on input line 17.
+
+(C:\Program Files\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count288
+\scratchdimen=\dimen159
+\scratchbox=\box55
+\nofMPsegments=\count289
+\nofMParguments=\count290
+\everyMPshowfont=\toks22
+\MPscratchCnt=\count291
+\MPscratchDim=\dimen160
+\MPnumerator=\count292
+\makeMPintoPDFobject=\count293
+\everyMPtoPDFconversion=\toks23
+) (C:\Program Files\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(C:\Program Files\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(93.95122pt, 409.60544pt, 93.95122pt)
+* v-part:(T,H,B)=(93.95122pt, 657.14441pt, 93.95122pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=409.60544pt
+* \textheight=657.14441pt
+* \oddsidemargin=21.68123pt
+* \evensidemargin=21.68123pt
+* \topmargin=-15.31877pt
+* \headheight=35.0pt
+* \headsep=25.0pt
+* \topskip=11.0pt
+* \footskip=30.0pt
+* \marginparwidth=50.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--25
+
+ []
+
+<Pictures/EC_POWER_XRGI_20_open_A4_landscape_CMYK_300dpi.jpg, id=1, 496.7358pt 
+x 561.0561pt>
+File: Pictures/EC_POWER_XRGI_20_open_A4_landscape_CMYK_300dpi.jpg Graphic file 
+(type jpg)
+<use Pictures/EC_POWER_XRGI_20_open_A4_landscape_CMYK_300dpi.jpg>
+Package pdftex.def Info: Pictures/EC_POWER_XRGI_20_open_A4_landscape_CMYK_300dp
+i.jpg  used on input line 39.
+(pdftex.def)             Requested size: 245.76576pt x 277.58237pt.
+[1
+
+{C:/Users/mfi/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <./Pictures/EC_
+POWER_XRGI_20_open_A4_landscape_CMYK_300dpi.jpg>] (Dipstick designspec.toc
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <10.95> on input line 3.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <8> on input line 3.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <6> on input line 3.
+)
+\tf@toc=\write3
+\openout3 = `"Dipstick designspec.toc"'.
+
+<Pictures/ECpowerLogo.jpg, id=9, 64.74188pt x 65.49469pt>
+File: Pictures/ECpowerLogo.jpg Graphic file (type jpg)
+<use Pictures/ECpowerLogo.jpg>
+Package pdftex.def Info: Pictures/ECpowerLogo.jpg  used on input line 51.
+(pdftex.def)             Requested size: 28.12494pt x 28.45274pt.
+
+[1 <./Pictures/ECpowerLogo.jpg>]
+File: Pictures/ECpowerLogo.jpg Graphic file (type jpg)
+<use Pictures/ECpowerLogo.jpg>
+Package pdftex.def Info: Pictures/ECpowerLogo.jpg  used on input line 84.
+(pdftex.def)             Requested size: 28.12494pt x 28.45274pt.
+ [1]
+File: Pictures/ECpowerLogo.jpg Graphic file (type jpg)
+<use Pictures/ECpowerLogo.jpg>
+Package pdftex.def Info: Pictures/ECpowerLogo.jpg  used on input line 110.
+(pdftex.def)             Requested size: 28.12494pt x 28.45274pt.
+ [2]
+<Pictures/Component modules.png, id=22, 413.29407pt x 261.22594pt>
+File: Pictures/Component modules.png Graphic file (type png)
+<use Pictures/Component modules.png>
+Package pdftex.def Info: Pictures/Component modules.png  used on input line 125
+.
+(pdftex.def)             Requested size: 327.6856pt x 207.11957pt.
+File: Pictures/ECpowerLogo.jpg Graphic file (type jpg)
+<use Pictures/ECpowerLogo.jpg>
+Package pdftex.def Info: Pictures/ECpowerLogo.jpg  used on input line 144.
+(pdftex.def)             Requested size: 28.12494pt x 28.45274pt.
+ [3 <./Pictures/Component modules.png>]
+File: Pictures/ECpowerLogo.jpg Graphic file (type jpg)
+<use Pictures/ECpowerLogo.jpg>
+Package pdftex.def Info: Pictures/ECpowerLogo.jpg  used on input line 172.
+(pdftex.def)             Requested size: 28.12494pt x 28.45274pt.
+[4]
+Underfull \hbox (badness 10000) in paragraph at lines 172--173
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 173--174
+
+ []
+
+File: Pictures/ECpowerLogo.jpg Graphic file (type jpg)
+<use Pictures/ECpowerLogo.jpg>
+Package pdftex.def Info: Pictures/ECpowerLogo.jpg  used on input line 185.
+(pdftex.def)             Requested size: 28.12494pt x 28.45274pt.
+[5]
+Overfull \hbox (9.27934pt too wide) in paragraph at lines 190--205
+ [][] 
+ []
+
+File: Pictures/ECpowerLogo.jpg Graphic file (type jpg)
+<use Pictures/ECpowerLogo.jpg>
+Package pdftex.def Info: Pictures/ECpowerLogo.jpg  used on input line 207.
+(pdftex.def)             Requested size: 28.12494pt x 28.45274pt.
+[6] (Dipstick designspec.aux)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+ ***********
+ ) 
+Here is how much of TeX's memory you used:
+ 2340 strings out of 467867
+ 38956 string characters out of 5428408
+ 456279 words of memory out of 5000000
+ 31235 multiletter control sequences out of 15000+600000
+ 633618 words of font info for 59 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 57i,15n,65p,244b,441s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\mfi\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm10
+95.pk><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Pr
+ogram Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Program Files/
+MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Program Files/MiKTeX/fonts/
+type1/public/amsfonts/cm/cmr12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/
+amsfonts/cm/cmti10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/
+cmti12.pfb>
+Output written on "Dipstick designspec.pdf" (8 pages, 693700 bytes).
+PDF statistics:
+ 69 PDF objects out of 1000 (max. 8388607)
+ 0 named destinations out of 1000 (max. 500000)
+ 16 words of extra memory for PDF output out of 10000 (max. 10000000)
+

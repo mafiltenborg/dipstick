@@ -1,0 +1,207 @@
+\documentclass[a4paper,11pt,titlepage]{article}
+% Here we specify addon-packages. This area is called 'preamble'.
+%\usepackage{fontspec}
+%\setmainfont{Arial} % Sets the main font
+%\usepackage{arial} % Sets the main font to Helvetica
+\usepackage{fancyhdr}   % For custom headers/footers
+\usepackage{graphicx}   % For including images\usepackage{syntonly}
+\usepackage{graphicx} 	% for placing figures
+\usepackage{float} 		% For allowing graphics, and other objects, to float around the page
+\usepackage[a4paper, margin=1.3in]{geometry}
+\setlength{\headheight}{35pt}  % or more as needed
+%\syntaxonly % Uncomment to do syntaxcheck-only
+
+% define the title
+\author{Martin Filtenborg}
+\title{Document title}
+\begin{document}
+
+\begin{titlepage}
+	
+	%----------------------------------------------------------------------------------------
+	%	DATE SECTION
+	%----------------------------------------------------------------------------------------
+	{\large \today }\\[2cm]
+	
+	%----------------------------------------------------------------------------------------
+	%	LOGO SECTION
+	%----------------------------------------------------------------------------------------
+	\centering
+	% Title
+    {\Huge\bfseries DipStick\par}
+	\vspace{1.5cm}
+	% Subtitle
+	{\Large\itshape Design specification\par}
+	\vspace{3cm}
+	% A nice picture
+	\begin{figure}[H]
+		\centering
+		\makebox[\textwidth]{\includegraphics[width=0.6\textwidth]{Pictures/EC_POWER_XRGI_20_open_A4_landscape_CMYK_300dpi}}
+	\end{figure}
+
+\end{titlepage}
+
+	\pagestyle{fancy}
+	\fancyhf{}  % clear all header and footer fields	
+
+	\fancyhead[L]{\includegraphics[height=1cm]{Pictures/ECpowerLogo.jpg}}
+	\fancyhead[C]{Design specification}
+	\tableofcontents
+
+	\newpage % Here we go with the brødtekst
+	\setcounter{page}{1} % Set the page counter to 3	
+	\fancyhead[R]{\thepage}
+	
+	\section{Revision history}
+	\begin{table}[h]	%Table is a float and must be forced to appear []h]ere
+		\centering%\small
+		\begin{tabular}{ll}
+			\multicolumn{2}{c}{List of authors}\\
+			\hline
+			\multicolumn{1}{l}{Initials} &\multicolumn{1}{l}{Author}\\
+			\hline
+			MFI &Martin Filtenborg\\
+			HF &Heine Frederiksen\\
+		\end{tabular}
+		\label{tab:Authors}
+	\end{table}
+
+
+	\begin{table}[h]	%Table is a float and must be forced to appear []h]ere
+		\centering%\small
+		\begin{tabular}{lll}
+			\multicolumn{3}{c}{Revision history}\\
+			\hline
+			\multicolumn{1}{l}{Date} &\multicolumn{1}{l}{Author} &\multicolumn{1}{l}{Change}\\
+			\hline
+			260107 &MFI &Initial issue\\
+			260122 &MFI &Changes added\\
+			260203 &MFI &More changes added, stuff removed that was no longer relevant.
+		\end{tabular}
+		\label{tab:Revisions}
+	\end{table}
+
+	\newpage
+	\section{Introduction}
+	\subsection{Purpose}
+	The purpose of this document is to describe:
+	\begin{itemize}
+		\item How the DipStick system functions.
+		\item The overall design considerations within the mechanical, electrical, hardware and software areas.
+		\item Software architecture and actual design; modules
+		\item The internal data structures.
+		\item Constraints.
+	\end{itemize}
+	
+	\subsection{References}
+	\begin{table}[h]	%Table is a float and must be forced to appear []h]ere
+		\centering%\small
+		\begin{tabular}{llll}
+			\multicolumn{1}{l}{Ref.} &\multicolumn{1}{l}{Title} &\multicolumn{1}{l}{Description} &\multicolumn{1}{l}{Rev}\\
+			\hline
+			1 &Development process &How we develop stuff at ECP &v0.1\\
+			2 &System requirement specification &Specifies the system requirements &v0.2\\
+			3 &XX Hardware schematic &CAD design document &v1.0\\
+			\hline
+		\end{tabular}
+		\label{tab:References}
+	\end{table}
+
+	\newpage
+	\section{Component design overview}
+	This chapter presents an overview of the DipStick non-mechanical oil level gauge, the known constraints, assumptions, and dependencies. DipStick is aimed at the XRGI system Power units.
+	\subsection{Modules}
+	\begin{itemize}
+		\item Oil level sensor.
+		\item Sensor housing with threaded cap.
+		\item Connecting cable.
+		\item Cabinet for the electronics.
+		\item Electronic circuit.
+		\item Measuring SW.
+	\end{itemize}
+
+	\begin{figure}[H]
+		\centering
+		\makebox[\textwidth]{\includegraphics[width=0.8\textwidth]{Pictures/Component modules.png}}
+	\end{figure}
+
+	\section{Electrical design}
+	\subsection{Overall design}
+	\subsection{Environment}
+	\subsection{Structural}
+	\subsection{Material selection}
+	\subsection{Produceability and serviceability}
+	\subsection{Electrical configuration}
+	\subsection{Electrical integration}
+
+	\section{Hardware design}
+	\subsection{Hardware components}
+	\subsection{Hardware integration}
+
+	\section{Software design}
+	\subsection{Software responsibility}
+	THe software is responsible for executing the actual measurement process as well as for operating the device's UI and communication interface; a LED and a RS485 communication port.
+	\subsection{Microprocessor}
+	Yes, there is one\ldots
+	We go with an STM32C09 ARM processor running C code developed in STM32CubeIDE.
+	\subsection{External interfaces}
+	Four-pole connector: GND, 12V, RS485 A and RS485 B
+	\begin{table}[h]	%Table is a float and must be forced to appear []h]ere
+		\centering%\small
+		\begin{tabular}{ll}
+			\multicolumn{1}{l}{Pin} &\multicolumn{1}{l}{Function}\\
+			\hline
+			1 &GND\\
+			2 &RS485 A\\
+			3 &RS 485 B\\
+			4 &12VDC\\
+			\hline
+		\end{tabular}
+		\label{tab:Communication interface}
+	\end{table}
+	\subsection{Architecture}
+	\subsubsection{Tasks}
+	\begin{itemize}
+		\item Measure oil level
+		\item Maintain communication interface RS485 (Modbus ASCII)
+		\item Blink LED to indicate "I'm alive"
+	\end{itemize}
+	\subsubsection{Measurement}
+	The measurement principle is this: Repeatedly do
+	\begin{itemize}
+		\item Measure the resistance A of a metal string suspended in liquid (here, oil),\\
+		\item Apply a known current for a known period of time,\\
+		\item Cut the current and \emph{immediately} measure the resistance B of the string,
+		\item The difference (A-B), \emph{delta} indicates how much of the metal string is suspended in liquid.
+		\item Calculate oil height from internal tables
+	\end{itemize}
+	\subsubsection{Communicate}
+	Modbus\ldots
+	\subsubsection{Blink LED}
+	That's an easy one\ldots
+	\subsection{Software modules}
+	\subsection{Network telegrams}
+
+	\newpage
+	\section{Appendix}
+	\subsection{Nomenclature list}
+	\begin{table}[h]	%Table is a float and must be forced to appear []h]ere
+		\centering%\small
+		\begin{tabular}{ll}
+			\multicolumn{1}{l}{Term} &\multicolumn{1}{l}{Explanation}\\
+			\hline
+			ECP &EC Power A/S\\
+			Plant &A Plant is multiple XRGI systems coupled in cascade.\\
+			System &A System is the XRGI and the overall functionality. A system consists \\
+			&of one or more Components\\
+			Component &A Component is a part of a system (sub-system), e.g. Control Panel,\\
+			&Power Unit, Heat Distributor, Storage Tank and various controls. \\
+			&A Component consists of one or more Modules.\\
+			Module &A Module is a part of a Component. E.g. the Flue Gas Cooler is a\\
+			&module in the Power Unit component.\\
+			\hline
+		\end{tabular}
+		\label{tab:Nomenclature}
+	\end{table}
+	
+\end{document}
