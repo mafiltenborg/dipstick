@@ -476,6 +476,108 @@
 				)
 			)
 		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0.762) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "Connector_Generic:Conn_01x04"
 			(pin_names
 				(offset 1.016) hide)
@@ -3858,16 +3960,34 @@
 		(uuid "2dad1084-7f69-4841-b488-1063773b76fc")
 	)
 	(junction
+		(at 68.58 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3128ca28-4f22-4c55-b4c1-3e31017869ce")
+	)
+	(junction
 		(at 45.72 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3493dda5-ac7f-494a-b14b-d9779176f265")
 	)
 	(junction
+		(at 189.23 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "34c0ead2-9521-4ef7-b914-ea013a8cc951")
+	)
+	(junction
 		(at 165.1 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3ac5861f-9780-4c1b-bbfc-d489887758c7")
+	)
+	(junction
+		(at 220.98 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4b1d965d-43d5-4101-930b-e425416a6f8b")
 	)
 	(junction
 		(at 261.62 118.11)
@@ -3880,6 +4000,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7cce43a1-548f-474f-a00e-0d48da4eb9f2")
+	)
+	(junction
+		(at 171.45 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7e3d6f0f-fd7d-42d8-9341-30995d7877f6")
 	)
 	(junction
 		(at 271.78 118.11)
@@ -3906,10 +4032,28 @@
 		(uuid "84612ae3-ed1c-4a3b-bf4f-9b303473f3ee")
 	)
 	(junction
+		(at 220.98 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "896534b4-399c-4e5a-8d84-c562101503fe")
+	)
+	(junction
+		(at 33.02 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95cb4858-a9af-4a9f-937f-1a294a0d35eb")
+	)
+	(junction
 		(at 194.31 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9608aea9-b7bd-4f48-bb41-527813fbcec9")
+	)
+	(junction
+		(at 266.7 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "96fe88c7-ddce-4c1d-b1b8-a669f88a5cfa")
 	)
 	(junction
 		(at 246.38 118.11)
@@ -3930,6 +4074,12 @@
 		(uuid "a45e6590-1429-4ee9-97ae-0a2550b1be9c")
 	)
 	(junction
+		(at 68.58 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a5735f91-1101-48f9-bf89-7214b96861d7")
+	)
+	(junction
 		(at 43.18 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3948,10 +4098,22 @@
 		(uuid "baad4b0e-d61f-43b3-9e77-38b36231764e")
 	)
 	(junction
+		(at 66.04 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cffc33a9-4460-4a44-9881-19a6239f4857")
+	)
+	(junction
 		(at 50.8 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d6c348bb-5834-4703-900a-201717560f53")
+	)
+	(junction
+		(at 246.38 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db759b30-fae9-459e-8a6d-b21db8feb8d2")
 	)
 	(junction
 		(at 130.81 184.15)
@@ -3970,6 +4132,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f68f5743-6bf5-47d0-98b5-56a426088ed8")
+	)
+	(junction
+		(at 35.56 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f8b7b3f9-0474-4a30-b7fe-044512da1fa5")
 	)
 	(no_connect
 		(at 81.28 115.57)
@@ -4099,7 +4267,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 36.83) (xy 33.02 68.58)
+			(xy 33.02 36.83) (xy 33.02 49.53)
 		)
 		(stroke
 			(width 0)
@@ -4149,6 +4317,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 63.5) (xy 72.39 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "292c6729-04ef-489c-a4be-71ece4614a03")
+	)
+	(wire
+		(pts
 			(xy 194.31 118.11) (xy 204.47 118.11)
 		)
 		(stroke
@@ -4159,7 +4337,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 120.65) (xy 209.55 120.65)
+			(xy 223.52 120.65) (xy 220.98 120.65)
 		)
 		(stroke
 			(width 0)
@@ -4196,6 +4374,16 @@
 			(type default)
 		)
 		(uuid "2f206c3b-e9be-4dd6-a6da-7703c722fc29")
+	)
+	(wire
+		(pts
+			(xy 220.98 120.65) (xy 209.55 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31fa70c9-3136-41ab-8805-a2a09a3b9cc5")
 	)
 	(wire
 		(pts
@@ -4289,7 +4477,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 118.11) (xy 271.78 118.11)
+			(xy 261.62 118.11) (xy 266.7 118.11)
 		)
 		(stroke
 			(width 0)
@@ -4429,6 +4617,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 71.12) (xy 64.77 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "716ae64c-aaaf-4a66-aa8e-aaba6659e72a")
+	)
+	(wire
+		(pts
 			(xy 181.61 121.92) (xy 181.61 127)
 		)
 		(stroke
@@ -4459,7 +4657,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 63.5) (xy 72.39 63.5)
+			(xy 64.77 63.5) (xy 68.58 63.5)
 		)
 		(stroke
 			(width 0)
@@ -4489,6 +4687,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 115.57) (xy 208.28 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "798707ff-cf70-47b4-94da-f767882d6aed")
+	)
+	(wire
+		(pts
 			(xy 27.94 125.73) (xy 21.59 125.73)
 		)
 		(stroke
@@ -4499,7 +4707,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 115.57) (xy 208.28 115.57)
+			(xy 223.52 115.57) (xy 220.98 115.57)
 		)
 		(stroke
 			(width 0)
@@ -4559,7 +4767,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 67.31) (xy 181.61 67.31)
+			(xy 165.1 67.31) (xy 171.45 67.31)
 		)
 		(stroke
 			(width 0)
@@ -4686,6 +4894,16 @@
 			(type default)
 		)
 		(uuid "9c5ce382-6a88-4fd0-914f-facb8d6622e6")
+	)
+	(wire
+		(pts
+			(xy 35.56 49.53) (xy 35.56 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d9417f1-442b-417e-b184-95a442040e01")
 	)
 	(wire
 		(pts
@@ -4819,6 +5037,16 @@
 	)
 	(wire
 		(pts
+			(xy 266.7 118.11) (xy 271.78 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3002e1f-c217-4871-81f5-38aef853d203")
+	)
+	(wire
+		(pts
 			(xy 27.94 31.75) (xy 43.18 31.75)
 		)
 		(stroke
@@ -4869,7 +5097,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 71.12) (xy 64.77 71.12)
+			(xy 72.39 71.12) (xy 68.58 71.12)
 		)
 		(stroke
 			(width 0)
@@ -5019,6 +5247,16 @@
 	)
 	(wire
 		(pts
+			(xy 171.45 67.31) (xy 181.61 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8231355-6669-4a29-8197-f4245a133a64")
+	)
+	(wire
+		(pts
 			(xy 194.31 106.68) (xy 194.31 109.22)
 		)
 		(stroke
@@ -5039,7 +5277,17 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 34.29) (xy 35.56 66.04)
+			(xy 33.02 49.53) (xy 33.02 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee23c218-5741-41e1-ad68-0e949b1916ff")
+	)
+	(wire
+		(pts
+			(xy 35.56 34.29) (xy 35.56 49.53)
 		)
 		(stroke
 			(width 0)
@@ -5253,7 +5501,7 @@
 		)
 		(uuid "15229155-2fd2-4019-be7b-c5ae1d033d28")
 	)
-	(label "SWDIO"
+	(label "SWCLK"
 		(at 82.55 118.11 0)
 		(effects
 			(font
@@ -5343,7 +5591,7 @@
 		)
 		(uuid "b0f915a7-02a5-413b-9f8c-add11ff340ca")
 	)
-	(label "SWCLK"
+	(label "SWDIO"
 		(at 82.55 120.65 0)
 		(effects
 			(font
@@ -5477,7 +5725,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0279be53-63b1-4a52-b06c-31b18d357224")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR038"
 			(at 254 134.62 0)
 			(effects
 				(font
@@ -5527,7 +5775,7 @@
 		(instances
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR036")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -5543,7 +5791,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0530e9fc-f0b7-43e4-9e9b-494f6cf0fe75")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR023"
 			(at 119.38 115.57 0)
 			(effects
 				(font
@@ -5593,7 +5841,72 @@
 		(instances
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR022")
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 246.38 110.49 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "05dc2e82-640b-4fe7-9d02-a8ad1eae116a")
+		(property "Reference" "TP12"
+			(at 252.73 110.49 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 249.682 113.03 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 246.38 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 246.38 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 246.38 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5d89645a-06ad-4c3a-87c5-dd0bc52e8b79")
+		)
+		(instances
+			(project "Dipstick"
+				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
+					(reference "TP12")
 					(unit 1)
 				)
 			)
@@ -5802,6 +6115,136 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 104.14 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0ac9bf81-8f34-4155-af5d-206920f445f1")
+		(property "Reference" "#PWR019"
+			(at 104.14 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 100.838 177.546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 104.14 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d78c79f7-a3d3-43d1-b2fd-270f10465379")
+		)
+		(instances
+			(project "Dipstick"
+				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 35.56 49.53 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0f197acd-dd66-4a47-9184-08cc38f8daf0")
+		(property "Reference" "TP2"
+			(at 41.91 49.53 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 38.862 52.07 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 35.56 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 35.56 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 35.56 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "89ac3cf0-7df9-407b-829b-eb4ed3958404")
+		)
+		(instances
+			(project "Dipstick"
+				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+24V")
 		(at 158.75 36.83 0)
 		(unit 1)
@@ -5811,7 +6254,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "144ffe12-2770-4897-8931-5edce7d17d17")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR029"
 			(at 158.75 40.64 0)
 			(effects
 				(font
@@ -5861,7 +6304,7 @@
 		(instances
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR027")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -6441,7 +6884,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2091f0e6-14ad-4380-bbe1-50bbccc6828f")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR026"
 			(at 130.81 193.04 0)
 			(effects
 				(font
@@ -6491,7 +6934,7 @@
 		(instances
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR020")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -6575,7 +7018,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2421dd00-1a64-4dac-ada3-f87950578656")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR030"
 			(at 158.75 86.36 0)
 			(effects
 				(font
@@ -6625,7 +7068,72 @@
 		(instances
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR028")
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 104.14 189.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "26145d89-b592-49fc-a417-bd1fb3a11809")
+		(property "Reference" "#PWR020"
+			(at 104.14 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 100.838 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 104.14 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "989556e9-c842-42c5-ae86-86ad23a48d8e")
+		)
+		(instances
+			(project "Dipstick"
+				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -6692,6 +7200,71 @@
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 66.04 66.04 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "275b8773-640e-4844-aa2a-c54ec979af80")
+		(property "Reference" "TP5"
+			(at 72.39 66.04 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 69.342 68.58 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 66.04 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 66.04 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 66.04 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fbdde0c9-56b4-4b2a-979b-aa3c54960e66")
+		)
+		(instances
+			(project "Dipstick"
+				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -6774,7 +7347,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2df3839a-e03c-4864-b277-47d3b7d52b10")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR034"
 			(at 194.31 133.35 0)
 			(effects
 				(font
@@ -6824,7 +7397,7 @@
 		(instances
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR032")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -6973,7 +7546,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "30a38975-246e-4b67-b2f0-cb138735177a")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR035"
 			(at 231.14 134.62 0)
 			(effects
 				(font
@@ -7023,7 +7596,72 @@
 		(instances
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR033")
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 33.02 49.53 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "30b2867d-48c7-43b8-8898-d7e3ac64e1de")
+		(property "Reference" "TP1"
+			(at 26.67 49.53 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 29.718 46.99 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 33.02 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 33.02 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 33.02 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "51f7ad8e-50c0-45aa-a6c9-2672bd2a3c75")
+		)
+		(instances
+			(project ""
+				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -7106,7 +7744,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "32cb5f37-9a98-4b91-864e-29b820d4fcad")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR040"
 			(at 271.78 148.59 0)
 			(effects
 				(font
@@ -7156,7 +7794,7 @@
 		(instances
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR038")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -7469,6 +8107,71 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 189.23 77.47 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3d644e12-7328-4082-b5a5-ee86badf6f77")
+		(property "Reference" "TP8"
+			(at 182.88 77.47 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 185.928 74.93 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 189.23 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 189.23 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 189.23 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a3c21648-0a40-41a6-a429-945ec56943a3")
+		)
+		(instances
+			(project "Dipstick"
+				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Amplifier_Operational:LM358_DFN")
 		(at 157.48 180.34 0)
 		(unit 3)
@@ -7637,7 +8340,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "411ee9d6-a3a5-4b02-9b8e-be25906800fe")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR024"
 			(at 125.73 107.95 0)
 			(effects
 				(font
@@ -7687,7 +8390,7 @@
 		(instances
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR023")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -8185,6 +8888,136 @@
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 171.45 67.31 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5c06a2a6-0d4e-4bcd-a841-7bd72527b903")
+		(property "Reference" "TP7"
+			(at 171.45 73.66 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 168.91 70.612 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 166.37 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 166.37 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 171.45 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "15e749d2-c660-478f-8f9e-6237acc81f6d")
+		)
+		(instances
+			(project "Dipstick"
+				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
+					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 189.23 93.98 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5cdc15f7-cb75-4ac9-88c9-35588131f915")
+		(property "Reference" "TP9"
+			(at 195.58 93.98 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 192.532 96.52 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 189.23 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 189.23 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 189.23 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ebe84de0-0b0c-488c-8d88-a98de006e62b")
+		)
+		(instances
+			(project "Dipstick"
+				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
+					(reference "TP9")
 					(unit 1)
 				)
 			)
@@ -8918,7 +9751,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "813f80c7-147e-460d-92e4-51568aa076df")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR027"
 			(at 154.94 176.53 0)
 			(effects
 				(font
@@ -8968,7 +9801,7 @@
 		(instances
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR025")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -9129,7 +9962,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8513f280-d66b-4a6a-a987-deb90059c570")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR032"
 			(at 181.61 133.35 0)
 			(effects
 				(font
@@ -9179,7 +10012,7 @@
 		(instances
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR029")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -9388,6 +10221,201 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 104.14 62.23 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9b74ef2a-b625-4134-b148-9d0929b77fa2")
+		(property "Reference" "TP6"
+			(at 104.14 68.58 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 101.6 65.532 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 99.06 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 99.06 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 104.14 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "690fd5fc-d6eb-4a6e-b75e-71006d0c5eaf")
+		)
+		(instances
+			(project "Dipstick"
+				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 68.58 63.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9b7ddc98-9ad9-4886-b562-439128cb0bc5")
+		(property "Reference" "TP4"
+			(at 68.58 57.15 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 71.12 60.198 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 73.66 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 73.66 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 68.58 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fcb3f379-ea3c-4d6b-b0a9-f74ffe4583ed")
+		)
+		(instances
+			(project "Dipstick"
+				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 220.98 120.65 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9ca8472f-e5ae-457e-8b6b-a66f7a636230")
+		(property "Reference" "TP11"
+			(at 220.98 127 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 218.44 123.952 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 215.9 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 215.9 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 220.98 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "93b1bf43-0b09-4f8c-824b-679250dc9674")
+		)
+		(instances
+			(project "Dipstick"
+				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
+					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 261.62 128.27 0)
 		(unit 1)
@@ -9397,7 +10425,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a3143da3-ea71-4034-8a9f-1a83a0832c25")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR039"
 			(at 261.62 134.62 0)
 			(effects
 				(font
@@ -9447,7 +10475,7 @@
 		(instances
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR037")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -9660,7 +10688,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 102.87 184.15 0)
+		(at 104.14 186.69 0)
 		(unit 1)
 		(exclude_from_sim yes)
 		(in_bom no)
@@ -9669,7 +10697,7 @@
 		(fields_autoplaced yes)
 		(uuid "ad85e209-3159-492f-8210-0e0765f0a8f6")
 		(property "Reference" "H2"
-			(at 105.41 181.6099 0)
+			(at 106.68 184.1499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9678,7 +10706,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 105.41 184.1499 0)
+			(at 106.68 186.6899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9687,7 +10715,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom"
-			(at 102.87 184.15 0)
+			(at 104.14 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9696,7 +10724,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 102.87 184.15 0)
+			(at 104.14 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9705,7 +10733,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 102.87 184.15 0)
+			(at 104.14 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9735,7 +10763,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b153e015-7484-4257-b40e-0cdecf4864b2")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR028"
 			(at 154.94 196.85 0)
 			(effects
 				(font
@@ -9785,7 +10813,72 @@
 		(instances
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR026")
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 68.58 71.12 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b3f352c0-3184-435d-bbdc-96aac345b01e")
+		(property "Reference" "TP3"
+			(at 68.58 77.47 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 66.04 74.422 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 63.5 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 63.5 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 68.58 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "47c19d16-af0d-4c23-8f35-013775c6901a")
+		)
+		(instances
+			(project "Dipstick"
+				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -9801,7 +10894,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b49365bd-c2e5-4258-b735-cc8cf8989964")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR037"
 			(at 241.3 142.24 0)
 			(effects
 				(font
@@ -9851,7 +10944,7 @@
 		(instances
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR035")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -10002,7 +11095,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bdd25776-73a7-4af5-877b-985889988383")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR022"
 			(at 119.38 107.95 0)
 			(effects
 				(font
@@ -10052,7 +11145,7 @@
 		(instances
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR021")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -10136,7 +11229,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c86261b8-84b3-476c-a4fd-65ab56c5d495")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR031"
 			(at 165.1 40.64 0)
 			(effects
 				(font
@@ -10186,7 +11279,7 @@
 		(instances
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR030")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -10419,7 +11512,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 102.87 175.26 0)
+		(at 104.14 172.72 0)
 		(unit 1)
 		(exclude_from_sim yes)
 		(in_bom no)
@@ -10428,7 +11521,7 @@
 		(fields_autoplaced yes)
 		(uuid "d0c5f8ec-bbeb-430c-9673-2b1216327bf2")
 		(property "Reference" "H1"
-			(at 105.41 172.7199 0)
+			(at 106.68 170.1799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10437,7 +11530,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 105.41 175.2599 0)
+			(at 106.68 172.7199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10446,7 +11539,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad_TopBottom"
-			(at 102.87 175.26 0)
+			(at 104.14 172.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10455,7 +11548,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 102.87 175.26 0)
+			(at 104.14 172.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10464,7 +11557,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 102.87 175.26 0)
+			(at 104.14 172.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10692,10 +11785,10 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "d870a967-73e7-49ad-b71a-d5986757c671")
 		(property "Reference" "R1"
-			(at 34.29 166.37 0)
+			(at 33.782 166.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10763,7 +11856,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d9d3db7e-9fbb-4ebb-abc7-6f126f98cf3f")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR025"
 			(at 125.73 115.57 0)
 			(effects
 				(font
@@ -10813,7 +11906,7 @@
 		(instances
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR024")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -10895,7 +11988,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "de52ffd4-18ff-4bf0-9a54-4711e1e5bcc1")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR021"
 			(at 109.22 78.74 0)
 			(effects
 				(font
@@ -10945,7 +12038,7 @@
 		(instances
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR019")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -11253,7 +12346,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ef3f1916-f965-46d4-9968-de65d73df311")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR033"
 			(at 189.23 66.04 0)
 			(effects
 				(font
@@ -11303,7 +12396,72 @@
 		(instances
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR031")
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 266.7 118.11 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f019b7ae-030d-473c-b207-87203db81855")
+		(property "Reference" "TP13"
+			(at 266.7 111.76 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 269.24 114.808 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 271.78 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 271.78 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 266.7 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cc5e64b4-917c-47fb-a802-99f4686ee9da")
+		)
+		(instances
+			(project "Dipstick"
+				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
+					(reference "TP13")
 					(unit 1)
 				)
 			)
@@ -11522,6 +12680,71 @@
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 220.98 115.57 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f5aab156-534d-41dc-a06f-ce53d17f38ac")
+		(property "Reference" "TP10"
+			(at 220.98 109.22 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 223.52 112.268 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 226.06 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 226.06 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 220.98 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fd7c4228-5055-4b5c-ae5e-34f48a7d5145")
+		)
+		(instances
+			(project "Dipstick"
+				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
+					(reference "TP10")
 					(unit 1)
 				)
 			)
@@ -11874,7 +13097,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff406d3b-13d0-4add-82d3-7173b72fe01b")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR036"
 			(at 241.3 134.62 0)
 			(effects
 				(font
@@ -11924,7 +13147,7 @@
 		(instances
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR034")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
