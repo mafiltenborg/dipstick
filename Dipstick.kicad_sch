@@ -4052,6 +4052,12 @@
 		)
 	)
 	(junction
+		(at 87.63 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0b50bcf3-f65b-4bad-bfb8-b2878d757d46")
+	)
+	(junction
 		(at 231.14 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4118,12 +4124,6 @@
 		(uuid "7a46838c-72fa-4c92-b142-c128ab916464")
 	)
 	(junction
-		(at 31.75 170.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7cce43a1-548f-474f-a00e-0d48da4eb9f2")
-	)
-	(junction
 		(at 271.78 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4170,6 +4170,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "96fe88c7-ddce-4c1d-b1b8-a669f88a5cfa")
+	)
+	(junction
+		(at 154.94 189.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "98b5f46f-01a3-4e4b-b064-1a69b58fa5fe")
 	)
 	(junction
 		(at 246.38 118.11)
@@ -4310,10 +4316,6 @@
 	(no_connect
 		(at 80.01 31.75)
 		(uuid "ea38792b-b1e0-49f1-b0c8-6706f04eb62b")
-	)
-	(no_connect
-		(at 157.48 187.96)
-		(uuid "f167b744-c7ed-4189-8bb0-100316eabc07")
 	)
 	(wire
 		(pts
@@ -4487,16 +4489,6 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 170.18) (xy 31.75 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e8885c3-4088-4840-a7cb-9e822fff28e4")
-	)
-	(wire
-		(pts
 			(xy 261.62 118.11) (xy 261.62 123.19)
 		)
 		(stroke
@@ -4577,16 +4569,6 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 176.53) (xy 31.75 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "41d48f32-959c-4226-b65d-9e1e02ee6edb")
-	)
-	(wire
-		(pts
 			(xy 130.81 184.15) (xy 130.81 186.69)
 		)
 		(stroke
@@ -4657,6 +4639,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 170.18) (xy 31.75 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ccd1754-8250-4b6c-b557-24fb1e8995aa")
+	)
+	(wire
+		(pts
 			(xy 27.94 138.43) (xy 27.94 140.97)
 		)
 		(stroke
@@ -4674,16 +4666,6 @@
 			(type default)
 		)
 		(uuid "5ebae90c-f956-4081-a97d-b01769d611c8")
-	)
-	(wire
-		(pts
-			(xy 31.75 170.18) (xy 31.75 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f0c97b6-d174-40a0-8d6c-5e5ab4a979cd")
 	)
 	(polyline
 		(pts
@@ -4724,6 +4706,26 @@
 			(type default)
 		)
 		(uuid "64aaae1d-5a6d-4148-8836-1ede606f7448")
+	)
+	(wire
+		(pts
+			(xy 154.94 189.23) (xy 154.94 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69bb299e-a253-4436-898c-cb3060d4bbd6")
+	)
+	(wire
+		(pts
+			(xy 157.48 189.23) (xy 154.94 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6dee463d-bf1c-4671-9588-30393c916e6f")
 	)
 	(wire
 		(pts
@@ -4887,7 +4889,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 187.96) (xy 154.94 190.5)
+			(xy 154.94 187.96) (xy 154.94 189.23)
 		)
 		(stroke
 			(width 0)
@@ -5087,16 +5089,6 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 170.18) (xy 31.75 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8b7dfa6-53c8-470c-9d58-89fd3260b81c")
-	)
-	(wire
-		(pts
 			(xy 189.23 78.74) (xy 189.23 77.47)
 		)
 		(stroke
@@ -5174,6 +5166,16 @@
 			(type default)
 		)
 		(uuid "b8fad339-6ffc-461a-a247-8f519f1d0b95")
+	)
+	(wire
+		(pts
+			(xy 24.13 170.18) (xy 31.75 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b96d2e55-5afa-4ac0-8e63-ee630dd3da38")
 	)
 	(wire
 		(pts
@@ -5264,6 +5266,16 @@
 			(type default)
 		)
 		(uuid "d288626b-9757-4d72-ad54-5c111071b1ff")
+	)
+	(wire
+		(pts
+			(xy 157.48 187.96) (xy 157.48 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2e9832c-6655-4f2a-b277-64256fe68acc")
 	)
 	(wire
 		(pts
@@ -9129,7 +9141,7 @@
 				)
 			)
 		)
-		(property "Value" "680R"
+		(property "Value" "2K7"
 			(at 90.17 68.58 90)
 			(effects
 				(font
@@ -11168,6 +11180,71 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 87.63 58.42 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b85acc05-467f-4407-98c6-921124e4068d")
+		(property "Reference" "TP14"
+			(at 81.28 58.42 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 84.328 55.88 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 87.63 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 87.63 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 87.63 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "949b89bc-c7ac-484e-82db-64a67e564080")
+		)
+		(instances
+			(project "Dipstick"
+				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
+					(reference "TP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 189.23 77.47 270)
 		(unit 1)
@@ -11729,74 +11806,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 31.75 173.99 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp yes)
-		(uuid "d38af039-8bbe-4052-80b9-894b26927d5b")
-		(property "Reference" "R2"
-			(at 34.29 173.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 35.56 176.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 31.75 173.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 31.75 173.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 31.75 173.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "6a126947-9d3d-470c-a8bd-27190e3e13d0")
-		)
-		(pin "2"
-			(uuid "130ff651-c95f-4575-9479-cbcfc931a3d4")
-		)
-		(instances
-			(project "Dipstick"
-				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 21.59 127 0)
 		(unit 1)
@@ -11925,72 +11934,6 @@
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
 					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 31.75 179.07 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dbd1e5c3-60d1-4562-8fc7-acdbcda8c6c1")
-		(property "Reference" "#PWR05"
-			(at 31.75 185.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 31.75 184.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 31.75 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 31.75 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 31.75 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "68f2d12f-9b07-4c43-ae1a-b517b5dd2984")
-		)
-		(instances
-			(project "Dipstick"
-				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
-					(reference "#PWR05")
 					(unit 1)
 				)
 			)
