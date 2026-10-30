@@ -5604,6 +5604,26 @@
 	)
 	(wire
 		(pts
+			(xy 26.67 59.69) (xy 27.94 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0461de8c-f905-4073-bb4a-25dea40b7079")
+	)
+	(wire
+		(pts
+			(xy 173.99 119.38) (xy 181.61 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "085c273b-139f-417c-9749-a93844fc3ff5")
+	)
+	(wire
+		(pts
 			(xy 27.94 34.29) (xy 35.56 34.29)
 		)
 		(stroke
@@ -5631,6 +5651,16 @@
 			(type default)
 		)
 		(uuid "0f6766ae-de73-4f25-8c21-1b7bb50d224f")
+	)
+	(wire
+		(pts
+			(xy 173.99 119.38) (xy 173.99 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1105fa71-9c25-45f5-aa42-04e41de0c36e")
 	)
 	(wire
 		(pts
@@ -5734,7 +5764,7 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 68.58) (xy 33.02 68.58)
+			(xy 22.86 68.58) (xy 33.02 68.58)
 		)
 		(stroke
 			(width 0)
@@ -6254,6 +6284,16 @@
 	)
 	(wire
 		(pts
+			(xy 173.99 134.62) (xy 173.99 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83f831ff-a8e3-48bb-8aa9-36a781dc35ff")
+	)
+	(wire
+		(pts
 			(xy 57.15 171.45) (xy 58.42 171.45)
 		)
 		(stroke
@@ -6604,7 +6644,7 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 50.8) (xy 35.56 50.8)
+			(xy 22.86 50.8) (xy 35.56 50.8)
 		)
 		(stroke
 			(width 0)
@@ -8095,6 +8135,87 @@
 			(project "Dipstick"
 				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
 					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:SMAJ15CA")
+		(at 173.99 130.81 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1916f15c-8e28-4ea9-8cb6-c9397f921a68")
+		(property "Reference" "D7"
+			(at 169.672 129.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "15V"
+			(at 168.656 131.318 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 179.07 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
+			(at 173.99 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "400W bidirectional Transient Voltage Suppressor, 15.0Vr, SMA(DO-214AC)"
+			(at 173.99 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f2e88629-a5fd-4507-8c3e-450b52fba16d")
+		)
+		(pin "2"
+			(uuid "6fd1f105-89cd-451c-8ad4-757fc74c4c93")
+		)
+		(instances
+			(project "Dipstick"
+				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -12850,6 +12971,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 173.99 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8c84ca2e-042d-4d48-988d-65fa5f24ac72")
+		(property "Reference" "#PWR043"
+			(at 173.99 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 173.99 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 173.99 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 173.99 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0c5949d7-ba44-41d6-977e-852984a7594a")
+		)
+		(instances
+			(project "Dipstick"
+				(path "/c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 40.64 39.37 0)
 		(unit 1)
 		(body_style 1)
@@ -14845,7 +15044,7 @@
 	)
 	(symbol
 		(lib_id "Diode:SM712_SOT23")
-		(at 24.13 59.69 90)
+		(at 22.86 59.69 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14855,7 +15054,7 @@
 		(dnp no)
 		(uuid "d1d609b6-b2a0-4c0c-866a-b96d23faa208")
 		(property "Reference" "D6"
-			(at 19.812 58.42 90)
+			(at 18.542 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14866,7 +15065,7 @@
 			)
 		)
 		(property "Value" "RS485"
-			(at 21.336 59.944 0)
+			(at 20.066 59.944 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14877,7 +15076,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 33.02 59.69 0)
+			(at 31.75 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14888,7 +15087,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sm712_datasheet.pdf.pdf"
-			(at 24.13 63.5 0)
+			(at 22.86 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14899,7 +15098,7 @@
 			)
 		)
 		(property "Description" "7V/12V, 600W Asymmetrical TVS Diode Array, SOT-23"
-			(at 24.13 59.69 0)
+			(at 22.86 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
