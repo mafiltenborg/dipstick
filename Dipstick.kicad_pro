@@ -78,11 +78,27 @@
       ],
       "drc_exclusions": [
         [
+          "courtyards_overlap|178291000|104534000|1bd26fac-d72d-4601-b206-c3e83cf70c05|32f3623b-67b5-44bc-8880-8733ebba02c6",
+          ""
+        ],
+        [
           "courtyards_overlap|190920000|83679238|215d0deb-46f4-475d-8e72-4a4af2bd9a88|5642c8ff-7a96-4900-876b-79e495d20600",
           ""
         ],
         [
+          "courtyards_overlap|194470000|96835000|1bd26fac-d72d-4601-b206-c3e83cf70c05|97d3c248-4823-411a-aa3b-f91d850dd049",
+          ""
+        ],
+        [
           "courtyards_overlap|209074129|85178000|42b04a81-50b0-4312-8c39-8b34548bf9b4|c4aa9b65-67d4-4535-a56d-1c5f5eefb213",
+          ""
+        ],
+        [
+          "courtyards_overlap|234171000|105383000|1fafe58f-3c15-4044-a088-6d2d586a8120|d4d32905-c756-476c-b883-08136bbbaf81",
+          ""
+        ],
+        [
+          "courtyards_overlap|234171000|99678000|1fafe58f-3c15-4044-a088-6d2d586a8120|a792c525-f2ba-466e-bbf7-5b8211c6bcf3",
           ""
         ],
         [
@@ -666,7 +682,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "gerber/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -842,7 +858,7 @@
         "uuid": "c7fd5fc1-0a9d-4ea2-8cba-dcf1e9918abe"
       }
     ],
-    "used_designators": "#PWR43,D7",
+    "used_designators": "#PWR43,D7,JP3,R18",
     "variants": []
   },
   "sheets": [
